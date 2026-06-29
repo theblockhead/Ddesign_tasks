@@ -1,0 +1,395 @@
+<mxfile host="app.diagrams.net" modified="2026-06-05T00:00:00.000Z" agent="claude-code" version="24.0.0" type="device">
+  <diagram name="timer_timing" id="timer_timing">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="20" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- =================================================================== -->
+        <!-- TITLE                                                               -->
+        <!-- =================================================================== -->
+        <mxCell id="title" value="down_counter_timer — Timing Diagrams (load · start · count · done)" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="80" y="20" width="1240" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- legend -->
+        <mxCell id="legend" value="Each tick = 1 clk period. N = load_val. done rises on the (N+1)-th clk after start." style="text;html=1;align=center;fontSize=13;fontColor=#cccccc;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="80" y="60" width="1240" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- =================================================================== -->
+        <!-- SCENARIO 1: Basic load -> start -> countdown -> done (N=3)          -->
+        <!-- =================================================================== -->
+        <mxCell id="s1_title" value="Scenario 1 — Basic operation:  load N=3, then start.  done rises after 4 clk." style="text;html=1;align=left;fontSize=14;fontStyle=1;fontColor=#9be39b;" vertex="1" parent="1">
+          <mxGeometry x="80" y="110" width="1240" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- clk: 12 ticks -->
+        <mxCell id="s1_clk_lbl" value="clk" style="text;html=1;align=right;fontSize=13;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="150" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_clk" value="" style="shape=mxgraph.signs.tech.clock;html=1;fillColor=none;strokeColor=#ffffff;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="180" y="148" width="0" height="0" as="geometry" />
+        </mxCell>
+        <!-- draw clk as a polyline -->
+        <mxCell id="s1_clk_wave" style="endArrow=none;html=1;strokeColor=#ffffff;strokeWidth=2;edgeStyle=none;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="170" as="sourcePoint" />
+            <mxPoint x="1300" y="170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="150" /><mxPoint x="220" y="150" /><mxPoint x="220" y="170" /><mxPoint x="260" y="170" /><mxPoint x="260" y="150" />
+              <mxPoint x="300" y="150" /><mxPoint x="300" y="170" /><mxPoint x="340" y="170" /><mxPoint x="340" y="150" /><mxPoint x="380" y="150" />
+              <mxPoint x="380" y="170" /><mxPoint x="420" y="170" /><mxPoint x="420" y="150" /><mxPoint x="460" y="150" /><mxPoint x="460" y="170" />
+              <mxPoint x="500" y="170" /><mxPoint x="500" y="150" /><mxPoint x="540" y="150" /><mxPoint x="540" y="170" /><mxPoint x="580" y="170" />
+              <mxPoint x="580" y="150" /><mxPoint x="620" y="150" /><mxPoint x="620" y="170" /><mxPoint x="660" y="170" /><mxPoint x="660" y="150" />
+              <mxPoint x="700" y="150" /><mxPoint x="700" y="170" /><mxPoint x="740" y="170" /><mxPoint x="740" y="150" /><mxPoint x="780" y="150" />
+              <mxPoint x="780" y="170" /><mxPoint x="820" y="170" /><mxPoint x="820" y="150" /><mxPoint x="860" y="150" /><mxPoint x="860" y="170" />
+              <mxPoint x="900" y="170" /><mxPoint x="900" y="150" /><mxPoint x="940" y="150" /><mxPoint x="940" y="170" /><mxPoint x="980" y="170" />
+              <mxPoint x="980" y="150" /><mxPoint x="1020" y="150" /><mxPoint x="1020" y="170" /><mxPoint x="1060" y="170" /><mxPoint x="1060" y="150" />
+              <mxPoint x="1100" y="150" /><mxPoint x="1100" y="170" /><mxPoint x="1140" y="170" /><mxPoint x="1140" y="150" /><mxPoint x="1180" y="150" />
+              <mxPoint x="1180" y="170" /><mxPoint x="1220" y="170" /><mxPoint x="1220" y="150" /><mxPoint x="1260" y="150" /><mxPoint x="1260" y="170" /><mxPoint x="1300" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- load: pulse high at t0..t1, low afterwards -->
+        <mxCell id="s1_load_lbl" value="load" style="text;html=1;align=right;fontSize=13;fontColor=#ffd966;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="195" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_load" style="endArrow=none;html=1;strokeColor=#ffd966;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="220" as="sourcePoint" />
+            <mxPoint x="1300" y="220" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="220" /><mxPoint x="220" y="220" /><mxPoint x="220" y="200" />
+              <mxPoint x="300" y="200" /><mxPoint x="300" y="220" /><mxPoint x="1300" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- load_val bus: shows '3' during load high, then becomes don't care -->
+        <mxCell id="s1_lv_lbl" value="load_val" style="text;html=1;align=right;fontSize=12;fontColor=#ffd966;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="240" width="100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_lv_bus" value="3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3d2f08;strokeColor=#ffd966;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="245" width="80" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- start: rises at t2, stays high through done assertion + a few cycles, then low -->
+        <mxCell id="s1_start_lbl" value="start" style="text;html=1;align=right;fontSize=13;fontColor=#a4d4ff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="285" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_start" style="endArrow=none;html=1;strokeColor=#a4d4ff;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="310" as="sourcePoint" />
+            <mxPoint x="1300" y="310" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="310" /><mxPoint x="380" y="310" /><mxPoint x="380" y="290" />
+              <mxPoint x="1100" y="290" /><mxPoint x="1100" y="310" /><mxPoint x="1300" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- count bus: load_val_q latched to 3 after load, count goes 3,2,1,0 during start -->
+        <mxCell id="s1_count_lbl" value="count" style="text;html=1;align=right;fontSize=12;fontColor=#9be39b;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="330" width="80" height="24" as="geometry" />
+        </mxCell>
+        <!-- count=3 from start until first decrement, then 2,1,0 -->
+        <mxCell id="s1_c3" value="3" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="335" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_c2" value="2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="335" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_c1" value="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="335" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_c0" value="0  (count == 0 -> done next clk)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="780" y="335" width="320" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- done: rises 4 cycles after start, stays high until !start -->
+        <mxCell id="s1_done_lbl" value="done" style="text;html=1;align=right;fontSize=13;fontColor=#ff9999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="375" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s1_done" style="endArrow=none;html=1;strokeColor=#ff9999;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="400" as="sourcePoint" />
+            <mxPoint x="1300" y="400" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="400" /><mxPoint x="940" y="400" /><mxPoint x="940" y="380" />
+              <mxPoint x="1100" y="380" /><mxPoint x="1100" y="400" /><mxPoint x="1300" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- annotation arrows -->
+        <mxCell id="s1_arrow1" value="start rises" style="endArrow=classic;html=1;strokeColor=#a4d4ff;fontColor=#a4d4ff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="420" as="sourcePoint" />
+            <mxPoint x="380" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_arrow2" value="N+1 = 4 clk later → done rises" style="endArrow=classic;html=1;strokeColor=#ff9999;fontColor=#ff9999;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="940" y="440" as="sourcePoint" />
+            <mxPoint x="940" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1_arrow3" value="!start → done clears, counter re-arms" style="endArrow=classic;html=1;strokeColor=#a4d4ff;fontColor=#a4d4ff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1100" y="440" as="sourcePoint" />
+            <mxPoint x="1100" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- =================================================================== -->
+        <!-- SCENARIO 2: load clears done mid-run (load N=2, start, done, load N=5) -->
+        <!-- =================================================================== -->
+        <mxCell id="s2_title" value="Scenario 2 — load while done is high (start still asserted): done clears, load_val_q updates, used on next run." style="text;html=1;align=left;fontSize=14;fontStyle=1;fontColor=#9be39b;" vertex="1" parent="1">
+          <mxGeometry x="80" y="540" width="1240" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- clk wave -->
+        <mxCell id="s2_clk_lbl" value="clk" style="text;html=1;align=right;fontSize=13;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="580" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_clk_wave" style="endArrow=none;html=1;strokeColor=#ffffff;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="600" as="sourcePoint" />
+            <mxPoint x="1300" y="600" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="580" /><mxPoint x="220" y="580" /><mxPoint x="220" y="600" /><mxPoint x="260" y="600" /><mxPoint x="260" y="580" />
+              <mxPoint x="300" y="580" /><mxPoint x="300" y="600" /><mxPoint x="340" y="600" /><mxPoint x="340" y="580" /><mxPoint x="380" y="580" />
+              <mxPoint x="380" y="600" /><mxPoint x="420" y="600" /><mxPoint x="420" y="580" /><mxPoint x="460" y="580" /><mxPoint x="460" y="600" />
+              <mxPoint x="500" y="600" /><mxPoint x="500" y="580" /><mxPoint x="540" y="580" /><mxPoint x="540" y="600" /><mxPoint x="580" y="600" />
+              <mxPoint x="580" y="580" /><mxPoint x="620" y="580" /><mxPoint x="620" y="600" /><mxPoint x="660" y="600" /><mxPoint x="660" y="580" />
+              <mxPoint x="700" y="580" /><mxPoint x="700" y="600" /><mxPoint x="740" y="600" /><mxPoint x="740" y="580" /><mxPoint x="780" y="580" />
+              <mxPoint x="780" y="600" /><mxPoint x="820" y="600" /><mxPoint x="820" y="580" /><mxPoint x="860" y="580" /><mxPoint x="860" y="600" />
+              <mxPoint x="900" y="600" /><mxPoint x="900" y="580" /><mxPoint x="940" y="580" /><mxPoint x="940" y="600" /><mxPoint x="980" y="600" />
+              <mxPoint x="980" y="580" /><mxPoint x="1020" y="580" /><mxPoint x="1020" y="600" /><mxPoint x="1060" y="600" /><mxPoint x="1060" y="580" />
+              <mxPoint x="1100" y="580" /><mxPoint x="1100" y="600" /><mxPoint x="1140" y="600" /><mxPoint x="1140" y="580" /><mxPoint x="1180" y="580" />
+              <mxPoint x="1180" y="600" /><mxPoint x="1220" y="600" /><mxPoint x="1220" y="580" /><mxPoint x="1260" y="580" /><mxPoint x="1260" y="600" /><mxPoint x="1300" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- load: high at t0, again at t6 (while done is high) -->
+        <mxCell id="s2_load_lbl" value="load" style="text;html=1;align=right;fontSize=13;fontColor=#ffd966;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="625" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_load" style="endArrow=none;html=1;strokeColor=#ffd966;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="650" as="sourcePoint" />
+            <mxPoint x="1300" y="650" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="650" /><mxPoint x="220" y="650" /><mxPoint x="220" y="630" />
+              <mxPoint x="300" y="630" /><mxPoint x="300" y="650" />
+              <mxPoint x="860" y="650" /><mxPoint x="860" y="630" />
+              <mxPoint x="940" y="630" /><mxPoint x="940" y="650" /><mxPoint x="1300" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- load_val bus -->
+        <mxCell id="s2_lv_lbl" value="load_val" style="text;html=1;align=right;fontSize=12;fontColor=#ffd966;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="670" width="100" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_lv_a" value="2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3d2f08;strokeColor=#ffd966;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="675" width="80" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_lv_b" value="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#3d2f08;strokeColor=#ffd966;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="860" y="675" width="80" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- start: high from t2 to end -->
+        <mxCell id="s2_start_lbl" value="start" style="text;html=1;align=right;fontSize=13;fontColor=#a4d4ff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="715" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_start" style="endArrow=none;html=1;strokeColor=#a4d4ff;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="740" as="sourcePoint" />
+            <mxPoint x="1300" y="740" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="740" /><mxPoint x="380" y="740" /><mxPoint x="380" y="720" /><mxPoint x="1300" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- count bus: 2,1,0,(done) then load clears, count reloaded to 5 from load_val_q on next !start (but start stays high — see RTL: load just clears done; count reload happens only on !start). To keep the waveform simple/correct, show count holds at 0 while done is high, then 5 reload only would happen on !start.  Document that behaviour. -->
+        <mxCell id="s2_count_lbl" value="count" style="text;html=1;align=right;fontSize=12;fontColor=#9be39b;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="760" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_c2" value="2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="765" width="240" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_c1" value="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="765" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_c0" value="0  (done held;  load high → done clears but count stays 0 while start high)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="620" y="765" width="680" height="22" as="geometry" />
+        </mxCell>
+
+        <!-- done: rises at t5, clears at load high, then immediately re-asserts since count is still 0 and start still high.  We document this in the annotation. -->
+        <mxCell id="s2_done_lbl" value="done" style="text;html=1;align=right;fontSize=13;fontColor=#ff9999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="805" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s2_done" style="endArrow=none;html=1;strokeColor=#ff9999;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="830" as="sourcePoint" />
+            <mxPoint x="1300" y="830" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="830" /><mxPoint x="780" y="830" /><mxPoint x="780" y="810" />
+              <mxPoint x="900" y="810" /><mxPoint x="900" y="830" /><mxPoint x="980" y="830" /><mxPoint x="980" y="810" /><mxPoint x="1300" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="s2_arrow1" value="done rises (count == 0)" style="endArrow=classic;html=1;strokeColor=#ff9999;fontColor=#ff9999;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="780" y="870" as="sourcePoint" />
+            <mxPoint x="780" y="815" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_arrow2" value="load high → done cleared, load_val_q updated to 5" style="endArrow=classic;html=1;strokeColor=#ffd966;fontColor=#ffd966;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="870" as="sourcePoint" />
+            <mxPoint x="900" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2_arrow3" value="done re-asserts (count still 0, start still high — drop start first)" style="endArrow=classic;html=1;strokeColor=#ff9999;fontColor=#ff9999;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="870" as="sourcePoint" />
+            <mxPoint x="980" y="815" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- =================================================================== -->
+        <!-- SCENARIO 3: mid-count abort by !start, then full re-run             -->
+        <!-- =================================================================== -->
+        <mxCell id="s3_title" value="Scenario 3 — Mid-count abort:  drop start before done.  Next start re-runs the FULL interval from latched value." style="text;html=1;align=left;fontSize=14;fontStyle=1;fontColor=#9be39b;" vertex="1" parent="1">
+          <mxGeometry x="80" y="960" width="1240" height="24" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s3_clk_lbl" value="clk" style="text;html=1;align=right;fontSize=13;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1000" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_clk_wave" style="endArrow=none;html=1;strokeColor=#ffffff;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="1020" as="sourcePoint" />
+            <mxPoint x="1300" y="1020" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="1000" /><mxPoint x="220" y="1000" /><mxPoint x="220" y="1020" /><mxPoint x="260" y="1020" /><mxPoint x="260" y="1000" />
+              <mxPoint x="300" y="1000" /><mxPoint x="300" y="1020" /><mxPoint x="340" y="1020" /><mxPoint x="340" y="1000" /><mxPoint x="380" y="1000" />
+              <mxPoint x="380" y="1020" /><mxPoint x="420" y="1020" /><mxPoint x="420" y="1000" /><mxPoint x="460" y="1000" /><mxPoint x="460" y="1020" />
+              <mxPoint x="500" y="1020" /><mxPoint x="500" y="1000" /><mxPoint x="540" y="1000" /><mxPoint x="540" y="1020" /><mxPoint x="580" y="1020" />
+              <mxPoint x="580" y="1000" /><mxPoint x="620" y="1000" /><mxPoint x="620" y="1020" /><mxPoint x="660" y="1020" /><mxPoint x="660" y="1000" />
+              <mxPoint x="700" y="1000" /><mxPoint x="700" y="1020" /><mxPoint x="740" y="1020" /><mxPoint x="740" y="1000" /><mxPoint x="780" y="1000" />
+              <mxPoint x="780" y="1020" /><mxPoint x="820" y="1020" /><mxPoint x="820" y="1000" /><mxPoint x="860" y="1000" /><mxPoint x="860" y="1020" />
+              <mxPoint x="900" y="1020" /><mxPoint x="900" y="1000" /><mxPoint x="940" y="1000" /><mxPoint x="940" y="1020" /><mxPoint x="980" y="1020" />
+              <mxPoint x="980" y="1000" /><mxPoint x="1020" y="1000" /><mxPoint x="1020" y="1020" /><mxPoint x="1060" y="1020" /><mxPoint x="1060" y="1000" />
+              <mxPoint x="1100" y="1000" /><mxPoint x="1100" y="1020" /><mxPoint x="1140" y="1020" /><mxPoint x="1140" y="1000" /><mxPoint x="1180" y="1000" />
+              <mxPoint x="1180" y="1020" /><mxPoint x="1220" y="1020" /><mxPoint x="1220" y="1000" /><mxPoint x="1260" y="1000" /><mxPoint x="1260" y="1020" /><mxPoint x="1300" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- load (assumed already loaded with N=7 earlier; show low here) -->
+        <mxCell id="s3_load_lbl" value="load" style="text;html=1;align=right;fontSize=13;fontColor=#ffd966;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1045" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_load" style="endArrow=none;html=1;strokeColor=#ffd966;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="1070" as="sourcePoint" />
+            <mxPoint x="1300" y="1070" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="1070" /><mxPoint x="1300" y="1070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3_lv_note" value="load_val_q = 7  (latched previously)" style="text;html=1;align=left;fontSize=11;fontStyle=2;fontColor=#ffd966;" vertex="1" parent="1">
+          <mxGeometry x="180" y="1085" width="320" height="18" as="geometry" />
+        </mxCell>
+
+        <!-- start: high t2..t5 (aborted partway), low t5..t7, high again t7..end -->
+        <mxCell id="s3_start_lbl" value="start" style="text;html=1;align=right;fontSize=13;fontColor=#a4d4ff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1115" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_start" style="endArrow=none;html=1;strokeColor=#a4d4ff;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="1140" as="sourcePoint" />
+            <mxPoint x="1300" y="1140" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="1140" /><mxPoint x="300" y="1140" /><mxPoint x="300" y="1120" />
+              <mxPoint x="540" y="1120" /><mxPoint x="540" y="1140" />
+              <mxPoint x="620" y="1140" /><mxPoint x="620" y="1120" /><mxPoint x="1300" y="1120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- count: 7,6,5,4 (aborted) -> reload to 7 on !start -> 7,6,5,4,3,2,1,0 -->
+        <mxCell id="s3_count_lbl" value="count" style="text;html=1;align=right;fontSize=12;fontColor=#9be39b;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1160" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_c7a" value="7" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="180" y="1165" width="160" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_c6" value="6" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1165" width="80" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_c5" value="5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1165" width="80" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_c4" value="4 (abort)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#5a1a1a;strokeColor=#ff9999;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="1165" width="80" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_c7b" value="7 (reloaded)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="580" y="1165" width="120" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_cdown" value="6 → 5 → 4 → 3 → 2 → 1 → 0  (8 clk to done)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#1a3a1a;strokeColor=#9be39b;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="1165" width="600" height="22" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s3_done_lbl" value="done" style="text;html=1;align=right;fontSize=13;fontColor=#ff9999;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1205" width="80" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="s3_done" style="endArrow=none;html=1;strokeColor=#ff9999;strokeWidth=2;edgeStyle=none;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="1230" as="sourcePoint" />
+            <mxPoint x="1300" y="1230" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="180" y="1230" /><mxPoint x="1260" y="1230" /><mxPoint x="1260" y="1210" /><mxPoint x="1300" y="1210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="s3_arrow1" value="!start before done → abort (count = 4 lost)" style="endArrow=classic;html=1;strokeColor=#a4d4ff;fontColor=#a4d4ff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="1270" as="sourcePoint" />
+            <mxPoint x="540" y="1145" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3_arrow2" value="re-start → full N+1 = 8 clk from N=7" style="endArrow=classic;html=1;strokeColor=#a4d4ff;fontColor=#a4d4ff;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="1270" as="sourcePoint" />
+            <mxPoint x="620" y="1125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3_arrow3" value="done after 8 clk" style="endArrow=classic;html=1;strokeColor=#ff9999;fontColor=#ff9999;fontSize=11;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1260" y="1270" as="sourcePoint" />
+            <mxPoint x="1260" y="1215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- =================================================================== -->
+        <!-- EQUATIONS / FREQ vs COUNT                                            -->
+        <!-- =================================================================== -->
+        <mxCell id="eq_box" value="Frequency vs Count Equations&#10;&#10;Let f_clk = clock frequency, T_clk = 1 / f_clk&#10;&#10;    t_done    = (N + 1) · T_clk        = (N + 1) / f_clk&#10;    N         = round(t_desired · f_clk) − 1&#10;    N_max     = 2^WIDTH − 1&#10;    t_max     = 2^WIDTH · T_clk&#10;&#10;Examples:&#10;  f_clk = 100 MHz,  t_desired = 100 ns   →   N = 9     (10 clk · 10 ns = 100 ns)&#10;  f_clk = 100 MHz,  t_desired = 1 µs     →   N = 99    (100 clk · 10 ns = 1 µs)&#10;  f_clk = 50  MHz,  t_desired = 1 µs     →   N = 49    (50 clk · 20 ns = 1 µs)&#10;  f_clk = 25  MHz,  t_desired = 10 µs    →   N = 249   (250 clk · 40 ns = 10 µs)&#10;&#10;Range @ f_clk = 100 MHz:  WIDTH=8 → t_max=2.56 µs   WIDTH=16 → t_max=655.36 µs   WIDTH=24 → t_max≈167.77 ms" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#2d2d2d;strokeColor=#888888;fontColor=#ffffff;fontSize=13;align=left;verticalAlign=top;spacingLeft=14;spacingTop=12;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1340" width="1240" height="300" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

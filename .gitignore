@@ -1,0 +1,22 @@
+# Local Claude Code settings (personal, not shared)
+.claude/settings.local.json
+
+# Simulation build artifacts
+*.vcd
+*.vvp
+*.vpd
+*.shm/
+*.log
+INCA_libs/
+xcelium.d/
+xrun.history
+xrun.log
+work/
+
+# Compiled Icarus vvp simulation outputs
+clk_div/sim_clk_div
+clk_div/sim_top
+
+# drawio backups
+.$*.drawio.bkp
+*.drawio.bkp

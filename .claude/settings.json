@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(vvp /tmp/tb_clk_div.out)",
+      "Bash(iverilog -g2012 -o /tmp/tb_clk_div.out clk_div/clk_div.sv clk_div/tb_clk_div.sv)",
+      "Bash(iverilog -g2012 -DSIM_ONLY -o /tmp/tb_rs.out reset_sync/reset_sync.sv reset_sync/tb_reset_sync.sv)",
+      "Bash(vvp /tmp/tb_rs.out)",
+      "Bash(iverilog -g2012 -o /tmp/tb_rs_nosim.out reset_sync/reset_sync.sv reset_sync/tb_reset_sync.sv)",
+      "Bash(vvp /tmp/tb_rs_nosim.out)",
+      "Bash(vvp /tmp/rs_tb)",
+      "Bash(iverilog -g2012 -DSIM_ONLY -o /tmp/rs_tb reset_sync.sv tb_reset_sync.sv)",
+      "Bash(iverilog -g2012 -DSIM_ONLY -o /tmp/rd verilog/reset_sync_delay.sv tb_reset_sync.sv)",
+      "Bash(vvp /tmp/rd)",
+      "Bash(iverilog -g2012 -DSIM_ONLY -o /tmp/ru /tmp/rs_user.sv tb_reset_sync.sv)",
+      "Bash(vvp /tmp/ru)",
+      "Bash(iverilog -g2012 -DSIM_ONLY -o /tmp/rf reset_sync.sv tb_reset_sync.sv)",
+      "Bash(vvp /tmp/rf)",
+      "Bash(echo \"exit=$?\")"
+    ]
+  }
+}
